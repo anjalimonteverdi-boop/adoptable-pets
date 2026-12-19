@@ -2,7 +2,6 @@
  "source": "shelter websites",
  "started": "2026-10-20",
  "first_seen": {
-  "berkeley-humane-83195": "2026-10-20",
   "berkeley-humane-83115": "2026-10-20",
   "berkeley-humane-82338": "2026-10-20",
   "berkeley-humane-80079": "2026-10-20",
@@ -14,7 +13,6 @@
   "berkeley-humane-83256": "2026-10-22",
   "berkeley-humane-83247": "2026-10-22",
   "pets-in-need-10546": "2026-10-22",
-  "berkeley-humane-83441": "2026-10-23",
   "berkeley-humane-83400": "2026-10-23",
   "berkeley-humane-83398": "2026-10-23",
   "berkeley-humane-83266": "2026-10-23",
@@ -29,7 +27,6 @@
   "pets-in-need-11551": "2026-11-06",
   "pets-in-need-11539": "2026-11-06",
   "hssv-502373": "2026-11-07",
-  "hssv-506538": "2026-11-09",
   "berkeley-humane-83975": "2026-11-12",
   "berkeley-humane-81600": "2026-11-12",
   "berkeley-humane-83997": "2026-11-13",
@@ -38,16 +35,13 @@
   "berkeley-humane-84154": "2026-11-17",
   "hssv-513500": "2026-11-17",
   "hssv-513498": "2026-11-17",
-  "hssv-512935": "2026-11-17",
   "berkeley-humane-84192": "2026-11-18",
   "hssv-514778": "2026-11-19",
   "pets-in-need-12180": "2026-11-20",
   "berkeley-humane-84261": "2026-11-21",
   "berkeley-humane-84228": "2026-11-21",
   "berkeley-humane-84218": "2026-11-21",
-  "hssv-517839": "2026-11-21",
   "hssv-517836": "2026-11-21",
-  "hssv-517800": "2026-11-21",
   "hssv-516857": "2026-11-21",
   "hssv-518916": "2026-11-22",
   "pets-in-need-12303": "2026-11-22",
@@ -62,27 +56,18 @@
   "hssv-522181": "2026-11-25",
   "hssv-521534": "2026-11-25",
   "hssv-521321": "2026-11-25",
-  "hssv-523175": "2026-11-26",
-  "hssv-523173": "2026-11-26",
   "pets-in-need-12409": "2026-11-26",
-  "hssv-525232": "2026-11-27",
   "hssv-525228": "2026-11-27",
-  "hssv-525226": "2026-11-27",
-  "hssv-526046": "2026-11-28",
   "hssv-525927": "2026-11-28",
-  "hssv-525880": "2026-11-28",
   "hssv-525878": "2026-11-28",
   "hssv-526312": "2026-11-29",
   "hssv-526306": "2026-11-29",
   "hssv-526302": "2026-11-29",
   "pets-in-need-12441": "2026-11-29",
   "hssv-527586": "2026-11-30",
-  "hssv-527467": "2026-11-30",
   "hssv-528001": "2026-12-02",
-  "hssv-527997": "2026-12-02",
   "hssv-527995": "2026-12-02",
   "hssv-527993": "2026-12-02",
-  "hssv-527987": "2026-12-02",
   "hssv-527979": "2026-12-02",
   "hssv-527972": "2026-12-02",
   "hssv-527962": "2026-12-02",
@@ -294,9 +279,45 @@
   "pets-in-need-13212": "2026-12-18",
   "pets-in-need-13204": "2026-12-18",
   "pets-in-need-12228": "2026-12-18",
-  "pets-in-need-12233": "2026-12-18"
+  "pets-in-need-12233": "2026-12-18",
+  "berkeley-humane-84963": "2026-12-19",
+  "berkeley-humane-84956": "2026-12-19",
+  "hssv-533384": "2026-12-19",
+  "hssv-533381": "2026-12-19",
+  "hssv-533375": "2026-12-19",
+  "hssv-533368": "2026-12-19",
+  "hssv-533331": "2026-12-19",
+  "hssv-533320": "2026-12-19",
+  "hssv-533315": "2026-12-19",
+  "hssv-533297": "2026-12-19",
+  "hssv-533244": "2026-12-19",
+  "hssv-533240": "2026-12-19",
+  "hssv-533237": "2026-12-19",
+  "hssv-533234": "2026-12-19",
+  "pets-in-need-13471": "2026-12-19",
+  "pets-in-need-13456": "2026-12-19",
+  "pets-in-need-13429": "2026-12-19",
+  "pets-in-need-13419": "2026-12-19",
+  "pets-in-need-13412": "2026-12-19",
+  "pets-in-need-13404": "2026-12-19"
  },
  "last_listing": {
+  "berkeley-humane-84963": {
+   "name": "Rainbow",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://berkeleyhumane.org/wp-content/uploads/2026/12/8ckpzdsd66yx7s4hbhscvsj8c.jpg",
+   "url": "https://berkeleyhumane.org/adoptable_pets/rainbow/",
+   "org": "Berkeley Humane"
+  },
+  "berkeley-humane-84956": {
+   "name": "Louella",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://berkeleyhumane.org/wp-content/uploads/2026/12/ao8qeked785dcoj33mhp5quw7-Large.jpg",
+   "url": "https://berkeleyhumane.org/adoptable_pets/louella/",
+   "org": "Berkeley Humane"
+  },
   "berkeley-humane-84909": {
    "name": "Mikey",
    "species": "Dog",
@@ -311,14 +332,6 @@
    "breed": "",
    "photo": "https://berkeleyhumane.org/wp-content/uploads/2026/12/IMG_2047-Large.jpg",
    "url": "https://berkeleyhumane.org/adoptable_pets/merrilee-maysilee/",
-   "org": "Berkeley Humane"
-  },
-  "berkeley-humane-84885": {
-   "name": "Chili Pepper",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://berkeleyhumane.org/wp-content/uploads/2026/12/IMG_2108-Large.jpg",
-   "url": "https://berkeleyhumane.org/adoptable_pets/chili-pepper/",
    "org": "Berkeley Humane"
   },
   "berkeley-humane-84810": {
@@ -346,7 +359,7 @@
    "org": "Berkeley Humane"
   },
   "berkeley-humane-84695": {
-   "name": "Santa Paws, Mrs.Claws",
+   "name": "Santa Paws",
    "species": "Cat",
    "breed": "",
    "photo": "https://berkeleyhumane.org/wp-content/uploads/2026/12/image9-2.jpeg",
@@ -497,20 +510,100 @@
    "url": "https://berkeleyhumane.org/adoptable_pets/scribble-squiggle-scrawl-scratch/",
    "org": "Berkeley Humane"
   },
-  "berkeley-humane-79780": {
-   "name": "Arya",
-   "species": "Cat",
+  "hssv-533384": {
+   "name": "Grinch",
+   "species": "Dog",
    "breed": "",
-   "photo": "https://berkeleyhumane.org/wp-content/uploads/2026/07/A05B2E8C-2BAD-49D3-8F07-C570F7E9EDB9-scaled.jpeg",
-   "url": "https://berkeleyhumane.org/adoptable_pets/arya/",
-   "org": "Berkeley Humane"
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1367115026.jpg?fit=1024%2C1298&ssl=1",
+   "url": "https://www.hssv.org/animals/533384/grinch",
+   "org": "Humane Society Silicon Valley"
   },
-  "hssv-533173": {
-   "name": "Biscuit",
+  "hssv-533381": {
+   "name": "Donna Who",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/118595534.jpg?fit=1024%2C1224&ssl=1",
+   "url": "https://www.hssv.org/animals/533381/donna-who",
+   "org": "Humane Society Silicon Valley"
+  },
+  "hssv-533375": {
+   "name": "Betty Lou",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1490858547.jpg?fit=1024%2C1377&ssl=1",
+   "url": "https://www.hssv.org/animals/533375/betty-lou",
+   "org": "Humane Society Silicon Valley"
+  },
+  "hssv-533368": {
+   "name": "Basil",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1952159442.jpg?fit=1024%2C1339&ssl=1",
+   "url": "https://www.hssv.org/animals/533368/basil",
+   "org": "Humane Society Silicon Valley"
+  },
+  "hssv-533331": {
+   "name": "Sequins",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2127304865.jpg?fit=1024%2C1371&ssl=1",
+   "url": "https://www.hssv.org/animals/533331/sequins",
+   "org": "Humane Society Silicon Valley"
+  },
+  "hssv-533320": {
+   "name": "Glitter",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1240741378.jpg?fit=1024%2C1332&ssl=1",
+   "url": "https://www.hssv.org/animals/533320/glitter",
+   "org": "Humane Society Silicon Valley"
+  },
+  "hssv-533315": {
+   "name": "James Bond",
    "species": "Cat",
    "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1429847541.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/533173/biscuit",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1945055960.jpg?fit=1024%2C1206&ssl=1",
+   "url": "https://www.hssv.org/animals/533315/james-bond",
+   "org": "Humane Society Silicon Valley"
+  },
+  "hssv-533297": {
+   "name": "Adonis",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2131886660.jpg?fit=1024%2C1381&ssl=1",
+   "url": "https://www.hssv.org/animals/533297/adonis",
+   "org": "Humane Society Silicon Valley"
+  },
+  "hssv-533244": {
+   "name": "Moto Moto",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/174208987.jpg?fit=768%2C1024&ssl=1",
+   "url": "https://www.hssv.org/animals/533244/moto-moto",
+   "org": "Humane Society Silicon Valley"
+  },
+  "hssv-533240": {
+   "name": "Chuck",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1279950704.jpg?fit=1024%2C1365&ssl=1",
+   "url": "https://www.hssv.org/animals/533240/chuck",
+   "org": "Humane Society Silicon Valley"
+  },
+  "hssv-533237": {
+   "name": "Toggle",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2115502985.jpg?fit=1024%2C1550&ssl=1",
+   "url": "https://www.hssv.org/animals/533237/toggle",
+   "org": "Humane Society Silicon Valley"
+  },
+  "hssv-533234": {
+   "name": "Gronk",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1311113944.jpg?fit=1024%2C1366&ssl=1",
+   "url": "https://www.hssv.org/animals/533234/gronk",
    "org": "Humane Society Silicon Valley"
   },
   "hssv-533080": {
@@ -533,24 +626,8 @@
    "name": "La Croix",
    "species": "Dog",
    "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1447612563.jpg?fit=768%2C1024&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1361705187.jpg?fit=768%2C1024&ssl=1",
    "url": "https://www.hssv.org/animals/533033/la-croix",
-   "org": "Humane Society Silicon Valley"
-  },
-  "hssv-532980": {
-   "name": "Kohlrabi",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/447667006.jpg?fit=768%2C1024&ssl=1",
-   "url": "https://www.hssv.org/animals/532980/kohlrabi",
-   "org": "Humane Society Silicon Valley"
-  },
-  "hssv-532972": {
-   "name": "Green Beans",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1858796822.jpg?fit=1024%2C1427&ssl=1",
-   "url": "https://www.hssv.org/animals/532972/green-beans",
    "org": "Humane Society Silicon Valley"
   },
   "hssv-532930": {
@@ -593,14 +670,6 @@
    "url": "https://www.hssv.org/animals/532853/detective-havarti",
    "org": "Humane Society Silicon Valley"
   },
-  "hssv-532851": {
-   "name": "Deputy Muenster",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/12794709.jpg?fit=768%2C1024&ssl=1",
-   "url": "https://www.hssv.org/animals/532851/deputy-muenster",
-   "org": "Humane Society Silicon Valley"
-  },
   "hssv-532849": {
    "name": "Constable Pepper Jack",
    "species": "Dog",
@@ -609,44 +678,12 @@
    "url": "https://www.hssv.org/animals/532849/constable-pepper-jack",
    "org": "Humane Society Silicon Valley"
   },
-  "hssv-532747": {
-   "name": "Spaghetti",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/421465677.jpg?fit=768%2C1024&ssl=1",
-   "url": "https://www.hssv.org/animals/532747/spaghetti",
-   "org": "Humane Society Silicon Valley"
-  },
-  "hssv-532739": {
-   "name": "Ravioli",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1920067748.jpg?fit=1024%2C1270&ssl=1",
-   "url": "https://www.hssv.org/animals/532739/ravioli",
-   "org": "Humane Society Silicon Valley"
-  },
-  "hssv-532731": {
-   "name": "Farfalle",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1248956557.jpg?fit=1024%2C1309&ssl=1",
-   "url": "https://www.hssv.org/animals/532731/farfalle",
-   "org": "Humane Society Silicon Valley"
-  },
   "hssv-532468": {
    "name": "Zelda",
    "species": "Cat",
    "breed": "",
    "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2017115879.jpg?fit=1024%2C1060&ssl=1",
    "url": "https://www.hssv.org/animals/532468/zelda",
-   "org": "Humane Society Silicon Valley"
-  },
-  "hssv-532378": {
-   "name": "Adonis",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1208278101.jpg?fit=1024%2C1381&ssl=1",
-   "url": "https://www.hssv.org/animals/532378/adonis",
    "org": "Humane Society Silicon Valley"
   },
   "hssv-532356": {
@@ -665,30 +702,6 @@
    "url": "https://www.hssv.org/animals/532234/garden-cupcake",
    "org": "Humane Society Silicon Valley"
   },
-  "hssv-532119": {
-   "name": "Ziti",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/93252955.jpg?fit=1024%2C1386&ssl=1",
-   "url": "https://www.hssv.org/animals/532119/ziti",
-   "org": "Humane Society Silicon Valley"
-  },
-  "hssv-532115": {
-   "name": "Rigatoni",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2021220262.jpg?fit=1024%2C1346&ssl=1",
-   "url": "https://www.hssv.org/animals/532115/rigatoni",
-   "org": "Humane Society Silicon Valley"
-  },
-  "hssv-532110": {
-   "name": "Ditalini",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/453548872.jpg?fit=1024%2C1379&ssl=1",
-   "url": "https://www.hssv.org/animals/532110/ditalini",
-   "org": "Humane Society Silicon Valley"
-  },
   "hssv-531963": {
    "name": "Sleigh Belle",
    "species": "Dog",
@@ -701,7 +714,7 @@
    "name": "Louise",
    "species": "Dog",
    "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/142073635.jpg?fit=1024%2C1208&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1479622493.jpg?fit=1024%2C1338&ssl=1",
    "url": "https://www.hssv.org/animals/531949/louise",
    "org": "Humane Society Silicon Valley"
   },
@@ -709,16 +722,8 @@
    "name": "Lorine",
    "species": "Dog",
    "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/327338449.jpg?fit=1024%2C1145&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/711784389.jpg?fit=1024%2C1217&ssl=1",
    "url": "https://www.hssv.org/animals/531946/lorine",
-   "org": "Humane Society Silicon Valley"
-  },
-  "hssv-531924": {
-   "name": "Bart",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/832741544.jpg?fit=1024%2C1143&ssl=1",
-   "url": "https://www.hssv.org/animals/531924/bart",
    "org": "Humane Society Silicon Valley"
   },
   "hssv-531674": {
@@ -789,7 +794,7 @@
    "name": "Pink Panther",
    "species": "Dog",
    "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/24014795.jpg?fit=1024%2C1542&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/262739091.jpg?fit=1024%2C1340&ssl=1",
    "url": "https://www.hssv.org/animals/530934/pink-panther",
    "org": "Humane Society Silicon Valley"
   },
@@ -797,7 +802,7 @@
    "name": "Shadow",
    "species": "Dog",
    "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/132041426.jpg?fit=1024%2C1590&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/202831835.jpg?fit=1024%2C1383&ssl=1",
    "url": "https://www.hssv.org/animals/530843/shadow",
    "org": "Humane Society Silicon Valley"
   },
@@ -805,7 +810,7 @@
    "name": "Tejava",
    "species": "Dog",
    "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1573105408.jpg?fit=1024%2C1166&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/37404692.jpg?fit=1024%2C1249&ssl=1",
    "url": "https://www.hssv.org/animals/530728/tejava",
    "org": "Humane Society Silicon Valley"
   },
@@ -813,7 +818,7 @@
    "name": "Snapple",
    "species": "Dog",
    "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/167598645.jpg?fit=1024%2C1507&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2139974585.jpg?fit=1024%2C1373&ssl=1",
    "url": "https://www.hssv.org/animals/530726/snapple",
    "org": "Humane Society Silicon Valley"
   },
@@ -821,7 +826,7 @@
    "name": "Arizona",
    "species": "Dog",
    "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1736651917.jpg?fit=1024%2C1566&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/621027939.jpg?fit=1024%2C1389&ssl=1",
    "url": "https://www.hssv.org/animals/530720/arizona",
    "org": "Humane Society Silicon Valley"
   },
@@ -893,7 +898,7 @@
    "name": "Bumble",
    "species": "Dog",
    "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1069926516.jpg?fit=768%2C1024&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/62990269.jpg?fit=768%2C1024&ssl=1",
    "url": "https://www.hssv.org/animals/521321/ace",
    "org": "Humane Society Silicon Valley"
   },
@@ -913,6 +918,54 @@
    "url": "https://www.hssv.org/animals/502373/helena",
    "org": "Humane Society Silicon Valley"
   },
+  "pets-in-need-13471": {
+   "name": "Lavender",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/IMG_1244-scaled.jpeg",
+   "url": "https://www.petsinneed.org/pet/lavender/",
+   "org": "Pets In Need"
+  },
+  "pets-in-need-13456": {
+   "name": "Indigo",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/IMG_1230-scaled.jpeg",
+   "url": "https://www.petsinneed.org/pet/indigo/",
+   "org": "Pets In Need"
+  },
+  "pets-in-need-13429": {
+   "name": "Lanette",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/IMG_3223-768x1024.jpeg",
+   "url": "https://www.petsinneed.org/pet/lanette/",
+   "org": "Pets In Need"
+  },
+  "pets-in-need-13419": {
+   "name": "Ham",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/IMG_3152-scaled.jpeg",
+   "url": "https://www.petsinneed.org/pet/ham/",
+   "org": "Pets In Need"
+  },
+  "pets-in-need-13412": {
+   "name": "Giblet",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/IMG_3167-1-scaled.jpeg",
+   "url": "https://www.petsinneed.org/pet/giblet/",
+   "org": "Pets In Need"
+  },
+  "pets-in-need-13404": {
+   "name": "Stuffing",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/IMG_3180-1-768x1024.jpeg",
+   "url": "https://www.petsinneed.org/pet/stuffing/",
+   "org": "Pets In Need"
+  },
   "pets-in-need-13212": {
    "name": "Daisy",
    "species": "Cat",
@@ -921,19 +974,11 @@
    "url": "https://www.petsinneed.org/pet/daisy-open-select-12-17/",
    "org": "Pets In Need"
   },
-  "pets-in-need-13204": {
-   "name": "Hobbes",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/PXL_20261214_190356284-scaled.jpg",
-   "url": "https://www.petsinneed.org/pet/hobbes/",
-   "org": "Pets In Need"
-  },
   "pets-in-need-13137": {
    "name": "Angus",
    "species": "Cat",
    "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/c0d76a2a-4539-40e0-94a1-b81c61d04902.jpeg",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/Screenshot-2026-12-18-153538-1.png",
    "url": "https://www.petsinneed.org/pet/angus-prepped-as-avail-needs-pics/",
    "org": "Pets In Need"
   },
@@ -941,16 +986,8 @@
    "name": "Camden",
    "species": "Cat",
    "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/A186652.2.jpg",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/c3.jpg",
    "url": "https://www.petsinneed.org/pet/camden/",
-   "org": "Pets In Need"
-  },
-  "pets-in-need-12979": {
-   "name": "The Muffin Man",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/Screenshot-2026-12-14-140535.png",
-   "url": "https://www.petsinneed.org/pet/the-muffin-man/",
    "org": "Pets In Need"
   },
   "pets-in-need-12885": {
@@ -1025,6 +1062,14 @@
    "url": "https://www.petsinneed.org/pet/goose/",
    "org": "Pets In Need"
   },
+  "pets-in-need-12596": {
+   "name": "Tia",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/IMG_6624.jpeg",
+   "url": "https://www.petsinneed.org/pet/tia-prepped-for-rwc/",
+   "org": "Pets In Need"
+  },
   "pets-in-need-12503": {
    "name": "Kippy",
    "species": "Cat",
@@ -1037,7 +1082,7 @@
    "name": "Tofu",
    "species": "Dog",
    "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/11/Screenshot-2026-11-20-151327.png",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/11/Screenshot-2026-12-18-100445.png",
    "url": "https://www.petsinneed.org/pet/tofu-prepped-needs-photos/",
    "org": "Pets In Need"
   },
@@ -1069,7 +1114,7 @@
    "name": "Kris Kringle",
    "species": "Dog",
    "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/11/IMG_7330-scaled.jpeg",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/11/IMG_7322-scaled.jpeg",
    "url": "https://www.petsinneed.org/pet/bliss/",
    "org": "Pets In Need"
   },
@@ -1085,7 +1130,7 @@
    "name": "Lima Bean",
    "species": "Dog",
    "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/11/Screenshot-2026-11-21-143731.png",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/11/IMG_7769-scaled.jpeg",
    "url": "https://www.petsinneed.org/pet/rwc-puppies-template/",
    "org": "Pets In Need"
   },
@@ -1115,6 +1160,166 @@
   }
  },
  "gone": [
+  {
+   "name": "Chili Pepper",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://berkeleyhumane.org/wp-content/uploads/2026/12/IMG_2108-Large.jpg",
+   "url": "https://berkeleyhumane.org/adoptable_pets/chili-pepper/",
+   "org": "Berkeley Humane",
+   "id": "berkeley-humane-84885",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Arya",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://berkeleyhumane.org/wp-content/uploads/2026/07/A05B2E8C-2BAD-49D3-8F07-C570F7E9EDB9-scaled.jpeg",
+   "url": "https://berkeleyhumane.org/adoptable_pets/arya/",
+   "org": "Berkeley Humane",
+   "id": "berkeley-humane-79780",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Biscuit",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1429847541.jpg?fit=1024%2C1365&ssl=1",
+   "url": "https://www.hssv.org/animals/533173/biscuit",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-533173",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Kohlrabi",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/447667006.jpg?fit=768%2C1024&ssl=1",
+   "url": "https://www.hssv.org/animals/532980/kohlrabi",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-532980",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Green Beans",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1858796822.jpg?fit=1024%2C1427&ssl=1",
+   "url": "https://www.hssv.org/animals/532972/green-beans",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-532972",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Deputy Muenster",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/12794709.jpg?fit=768%2C1024&ssl=1",
+   "url": "https://www.hssv.org/animals/532851/deputy-muenster",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-532851",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Spaghetti",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/421465677.jpg?fit=768%2C1024&ssl=1",
+   "url": "https://www.hssv.org/animals/532747/spaghetti",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-532747",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Ravioli",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1920067748.jpg?fit=1024%2C1270&ssl=1",
+   "url": "https://www.hssv.org/animals/532739/ravioli",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-532739",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Farfalle",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1248956557.jpg?fit=1024%2C1309&ssl=1",
+   "url": "https://www.hssv.org/animals/532731/farfalle",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-532731",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Adonis",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1208278101.jpg?fit=1024%2C1381&ssl=1",
+   "url": "https://www.hssv.org/animals/532378/adonis",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-532378",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Ziti",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/93252955.jpg?fit=1024%2C1386&ssl=1",
+   "url": "https://www.hssv.org/animals/532119/ziti",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-532119",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Rigatoni",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2021220262.jpg?fit=1024%2C1346&ssl=1",
+   "url": "https://www.hssv.org/animals/532115/rigatoni",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-532115",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Ditalini",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/453548872.jpg?fit=1024%2C1379&ssl=1",
+   "url": "https://www.hssv.org/animals/532110/ditalini",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-532110",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Bart",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/832741544.jpg?fit=1024%2C1143&ssl=1",
+   "url": "https://www.hssv.org/animals/531924/bart",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-531924",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "Hobbes",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/PXL_20261214_190356284-scaled.jpg",
+   "url": "https://www.petsinneed.org/pet/hobbes/",
+   "org": "Pets In Need",
+   "id": "pets-in-need-13204",
+   "left_on": "2026-12-19"
+  },
+  {
+   "name": "The Muffin Man",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/Screenshot-2026-12-14-140535.png",
+   "url": "https://www.petsinneed.org/pet/the-muffin-man/",
+   "org": "Pets In Need",
+   "id": "pets-in-need-12979",
+   "left_on": "2026-12-19"
+  },
   {
    "name": "Maile",
    "species": "Cat",
@@ -2686,16 +2891,6 @@
    "left_on": "2026-12-06"
   },
   {
-   "name": "Tia",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/IMG_6624.jpeg",
-   "url": "https://www.petsinneed.org/pet/tia-prepped-for-rwc/",
-   "org": "Pets In Need",
-   "id": "pets-in-need-12596",
-   "left_on": "2026-12-06"
-  },
-  {
    "name": "Laila",
    "species": "Dog",
    "breed": "",
@@ -2874,156 +3069,6 @@
    "org": "Pets In Need",
    "id": "pets-in-need-12512",
    "left_on": "2026-12-05"
-  },
-  {
-   "name": "Malu",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://berkeleyhumane.org/wp-content/uploads/2026/10/IMG_9544-scaled.jpeg",
-   "url": "https://berkeleyhumane.org/adoptable_pets/waiele-malu-meli/",
-   "org": "Berkeley Humane",
-   "id": "berkeley-humane-83441",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Ahi",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://berkeleyhumane.org/wp-content/uploads/2026/10/IMG_6795.jpg",
-   "url": "https://berkeleyhumane.org/adoptable_pets/ahi/",
-   "org": "Berkeley Humane",
-   "id": "berkeley-humane-83195",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Pinstripes",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1970021912.jpg?fit=1024%2C1366&ssl=1",
-   "url": "https://www.hssv.org/animals/527997/pinstripes",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-527997",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Ivan",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/159184268.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/527987/ivan",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-527987",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Richie",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1037858350.jpg?fit=1024%2C1318&ssl=1",
-   "url": "https://www.hssv.org/animals/527467/richie",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-527467",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Fifi",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1967535452.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/526046/fifi",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-526046",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Emberly",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1524088679.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/525880/emberly",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-525880",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Nicholas",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/11/238895649.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/525232/purple",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-525232",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Claus",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/11/453440851.jpg?fit=768%2C1024&ssl=1",
-   "url": "https://www.hssv.org/animals/525226/juicy",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-525226",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Garden Rutabaga",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/11/112624583.jpg?fit=1024%2C1463&ssl=1",
-   "url": "https://www.hssv.org/animals/523175/garden-rutabaga",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-523175",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Garden Romaine",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/11/1772841656.jpg?fit=1024%2C1463&ssl=1",
-   "url": "https://www.hssv.org/animals/523173/garden-romaine",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-523173",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Peppermint",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1913506743.jpg?fit=1024%2C1362&ssl=1",
-   "url": "https://www.hssv.org/animals/517839/goddard",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-517839",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Quinoa",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/11/597638609.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/517800/quinoa",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-517800",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "S’More",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1066682166.jpg?fit=1024%2C1452&ssl=1",
-   "url": "https://www.hssv.org/animals/512935/smore",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-512935",
-   "left_on": "2026-12-04"
-  },
-  {
-   "name": "Jenny",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/11/2146175681.jpg?fit=1024%2C1455&ssl=1",
-   "url": "https://www.hssv.org/animals/506538/jenny",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-506538",
-   "left_on": "2026-12-04"
   }
  ]
 }
