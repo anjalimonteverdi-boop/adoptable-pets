@@ -7,15 +7,139 @@
   "lat": 37.7726,
   "lon": -122.4099
  },
- "updated": "2026-12-24",
- "generated_at": "2026-12-24T19:33:42+00:00",
+ "updated": "2026-12-25",
+ "generated_at": "2026-12-25T19:21:03+00:00",
  "source": "shelter websites",
  "summary": {
-  "new_today": 12,
-  "left_since_last_run": 18,
+  "new_today": 4,
+  "left_since_last_run": 6,
   "first_run": false
  },
  "animals": [
+  {
+   "id": "hssv-534609",
+   "name": "Stevie",
+   "species": "Dog",
+   "breed": "",
+   "age": "",
+   "sex": "Female",
+   "size": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1273150510.jpg?fit=1024%2C1713&ssl=1",
+   "url": "https://www.hssv.org/animals/534609/stevie",
+   "distance": 36.5,
+   "org": {
+    "id": "hssv",
+    "name": "Humane Society Silicon Valley",
+    "type": "Shelter",
+    "city": "Milpitas",
+    "state": "CA",
+    "url": "https://www.hssv.org",
+    "lat": 37.4231,
+    "lon": -121.9095,
+    "region": "Northern California",
+    "metro": "Bay Area",
+    "subarea": "South Bay"
+   },
+   "photo_source": "https://www.hssv.org/wp-content/uploads/2026/12/1273150510.jpg",
+   "photo_checked": 3,
+   "facts_checked": 2,
+   "first_seen": "2026-12-25",
+   "new": true
+  },
+  {
+   "id": "hssv-534495",
+   "name": "Spindrift",
+   "species": "Dog",
+   "breed": "",
+   "age": "Baby",
+   "sex": "Male",
+   "size": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/720027860.jpg?fit=1024%2C1366&ssl=1",
+   "url": "https://www.hssv.org/animals/534495/spindrift",
+   "distance": 36.5,
+   "org": {
+    "id": "hssv",
+    "name": "Humane Society Silicon Valley",
+    "type": "Shelter",
+    "city": "Milpitas",
+    "state": "CA",
+    "url": "https://www.hssv.org",
+    "lat": 37.4231,
+    "lon": -121.9095,
+    "region": "Northern California",
+    "metro": "Bay Area",
+    "subarea": "South Bay"
+   },
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1358292499.jpg?fit=1024%2C1365&ssl=1",
+   "photo_checked": 3,
+   "age_months": 1.6,
+   "age_text": "7 weeks",
+   "facts_checked": 2,
+   "first_seen": "2026-12-25",
+   "new": true
+  },
+  {
+   "id": "hssv-534493",
+   "name": "Pellegrino",
+   "species": "Dog",
+   "breed": "",
+   "age": "Baby",
+   "sex": "Female",
+   "size": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/411167675.jpg?fit=1024%2C1154&ssl=1",
+   "url": "https://www.hssv.org/animals/534493/pellegrino",
+   "distance": 36.5,
+   "org": {
+    "id": "hssv",
+    "name": "Humane Society Silicon Valley",
+    "type": "Shelter",
+    "city": "Milpitas",
+    "state": "CA",
+    "url": "https://www.hssv.org",
+    "lat": 37.4231,
+    "lon": -121.9095,
+    "region": "Northern California",
+    "metro": "Bay Area",
+    "subarea": "South Bay"
+   },
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1271216360.jpg?fit=1024%2C768&ssl=1",
+   "photo_checked": 3,
+   "age_months": 1.6,
+   "age_text": "7 weeks",
+   "facts_checked": 2,
+   "first_seen": "2026-12-25",
+   "new": true
+  },
+  {
+   "id": "hssv-534584",
+   "name": "Helena",
+   "species": "Dog",
+   "breed": "",
+   "age": "",
+   "sex": "Female",
+   "size": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1315558450.jpg?fit=768%2C1024&ssl=1",
+   "url": "https://www.hssv.org/animals/534584/helena",
+   "distance": 36.5,
+   "org": {
+    "id": "hssv",
+    "name": "Humane Society Silicon Valley",
+    "type": "Shelter",
+    "city": "Milpitas",
+    "state": "CA",
+    "url": "https://www.hssv.org",
+    "lat": 37.4231,
+    "lon": -121.9095,
+    "region": "Northern California",
+    "metro": "Bay Area",
+    "subarea": "South Bay"
+   },
+   "photo_source": "https://www.hssv.org/wp-content/uploads/2026/12/1315558450.jpg",
+   "photo_checked": 3,
+   "facts_checked": 2,
+   "first_seen": "2026-12-25",
+   "new": true
+  },
   {
    "id": "hssv-534451",
    "name": "Wreath",
@@ -46,7 +170,7 @@
    "age_text": "8 weeks",
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "pets-in-need-13781",
@@ -78,7 +202,7 @@
    "age_text": "2 months",
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534415",
@@ -110,7 +234,7 @@
    "age_text": "8 weeks",
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534413",
@@ -142,7 +266,7 @@
    "age_text": "8 weeks",
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534378",
@@ -152,7 +276,7 @@
    "age": "Young",
    "sex": "Female",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2101342692.jpg?fit=1024%2C1232&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2136337062.jpg?fit=1024%2C1500&ssl=1",
    "url": "https://www.hssv.org/animals/534378/sleigh-belle",
    "distance": 36.5,
    "org": {
@@ -168,13 +292,13 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2081786253.jpg?fit=1024%2C1232&ssl=1",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/580536323.jpg?fit=1024%2C1500&ssl=1",
    "photo_checked": 3,
    "age_months": 24.7,
    "age_text": "2 years",
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534465",
@@ -206,7 +330,7 @@
    "age_text": "5 years",
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534371",
@@ -236,7 +360,7 @@
    "photo_checked": 3,
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534411",
@@ -246,7 +370,7 @@
    "age": "Baby",
    "sex": "Male",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/117918231.jpg?fit=1024%2C1365&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/339739212.jpg?fit=1024%2C1365&ssl=1",
    "url": "https://www.hssv.org/animals/534411/garland",
    "distance": 36.5,
    "org": {
@@ -262,13 +386,13 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/15053106.jpg?fit=1024%2C1367&ssl=1",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/117918231.jpg?fit=1024%2C1365&ssl=1",
    "photo_checked": 3,
    "age_months": 1.8,
    "age_text": "8 weeks",
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534449",
@@ -300,7 +424,7 @@
    "age_text": "2 years",
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534471",
@@ -310,7 +434,7 @@
    "age": "Baby",
    "sex": "Male",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1260682166.jpg?fit=1024%2C828&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/945231647.jpg?fit=1024%2C828&ssl=1",
    "url": "https://www.hssv.org/animals/534471/detective-havarti",
    "distance": 36.5,
    "org": {
@@ -326,13 +450,13 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://www.hssv.org/wp-content/uploads/2026/12/1260682166.jpg",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1260682166.jpg?fit=1024%2C828&ssl=1",
    "photo_checked": 3,
    "age_months": 1.8,
    "age_text": "8 weeks",
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534402",
@@ -364,7 +488,7 @@
    "age_text": "4 years",
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534409",
@@ -396,7 +520,7 @@
    "age_text": "8 weeks",
    "facts_checked": 2,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "id": "berkeley-humane-85052",
@@ -581,46 +705,14 @@
    "new": false
   },
   {
-   "id": "hssv-534040",
-   "name": "Rosemary",
-   "species": "Dog",
-   "breed": "",
-   "age": "Young",
-   "sex": "Female",
-   "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1940526058.jpg?fit=1024%2C1019&ssl=1",
-   "url": "https://www.hssv.org/animals/534040/rosemary",
-   "distance": 36.5,
-   "org": {
-    "id": "hssv",
-    "name": "Humane Society Silicon Valley",
-    "type": "Shelter",
-    "city": "Milpitas",
-    "state": "CA",
-    "url": "https://www.hssv.org",
-    "lat": 37.4231,
-    "lon": -121.9095,
-    "region": "Northern California",
-    "metro": "Bay Area",
-    "subarea": "South Bay"
-   },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1611195482.jpg?fit=1024%2C1019&ssl=1",
-   "photo_checked": 3,
-   "age_months": 24.2,
-   "age_text": "2 years",
-   "facts_checked": 2,
-   "first_seen": "2026-12-22",
-   "new": false
-  },
-  {
    "id": "hssv-534103",
-   "name": "Rocky",
+   "name": "Tux",
    "species": "Dog",
    "breed": "",
    "age": "",
    "sex": "Male",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1917002106.jpg?fit=1024%2C1345&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2054259983.jpg?fit=1024%2C1345&ssl=1",
    "url": "https://www.hssv.org/animals/534103/rocky",
    "distance": 36.5,
    "org": {
@@ -636,22 +728,22 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/363294632.jpg?fit=1024%2C1345&ssl=1",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1308591425.jpg?fit=1024%2C1345&ssl=1",
    "photo_checked": 3,
    "facts_checked": 2,
    "first_seen": "2026-12-22",
    "new": false
   },
   {
-   "id": "hssv-534098",
-   "name": "Louise Belcher",
-   "species": "Cat",
+   "id": "hssv-534040",
+   "name": "Rosemary",
+   "species": "Dog",
    "breed": "",
    "age": "Young",
    "sex": "Female",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1739020545.jpg?fit=1024%2C1102&ssl=1",
-   "url": "https://www.hssv.org/animals/534098/louise-belcher",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/711144664.jpg?fit=1024%2C1019&ssl=1",
+   "url": "https://www.hssv.org/animals/534040/rosemary",
    "distance": 36.5,
    "org": {
     "id": "hssv",
@@ -666,40 +758,10 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1746482991.jpg?fit=1024%2C1102&ssl=1",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1940526058.jpg?fit=1024%2C1019&ssl=1",
    "photo_checked": 3,
-   "age_months": 24.0,
+   "age_months": 24.2,
    "age_text": "2 years",
-   "facts_checked": 2,
-   "first_seen": "2026-12-22",
-   "new": false
-  },
-  {
-   "id": "hssv-534003",
-   "name": "Brussel Sprouts",
-   "species": "Cat",
-   "breed": "",
-   "age": "Baby",
-   "sex": "Male",
-   "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1585305773.jpg?fit=1024%2C1306&ssl=1",
-   "url": "https://www.hssv.org/animals/534003/brussel-sprouts",
-   "distance": 36.5,
-   "org": {
-    "id": "hssv",
-    "name": "Humane Society Silicon Valley",
-    "type": "Shelter",
-    "city": "Milpitas",
-    "state": "CA",
-    "url": "https://www.hssv.org",
-    "lat": 37.4231,
-    "lon": -121.9095,
-    "region": "Northern California",
-    "metro": "Bay Area",
-    "subarea": "South Bay"
-   },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/379171483.jpg?fit=1024%2C1306&ssl=1",
-   "photo_checked": 3,
    "facts_checked": 2,
    "first_seen": "2026-12-22",
    "new": false
@@ -799,36 +861,6 @@
    "new": false
   },
   {
-   "id": "hssv-533703",
-   "name": "Gumdrop",
-   "species": "Dog",
-   "breed": "",
-   "age": "Baby",
-   "sex": "Male",
-   "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1885781096.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/533703/gumdrop",
-   "distance": 36.5,
-   "org": {
-    "id": "hssv",
-    "name": "Humane Society Silicon Valley",
-    "type": "Shelter",
-    "city": "Milpitas",
-    "state": "CA",
-    "url": "https://www.hssv.org",
-    "lat": 37.4231,
-    "lon": -121.9095,
-    "region": "Northern California",
-    "metro": "Bay Area",
-    "subarea": "South Bay"
-   },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1867607208.jpg?fit=1024%2C1365&ssl=1",
-   "photo_checked": 3,
-   "facts_checked": 2,
-   "first_seen": "2026-12-21",
-   "new": false
-  },
-  {
    "id": "hssv-533690",
    "name": "Claire",
    "species": "Dog",
@@ -856,36 +888,6 @@
    "photo_checked": 3,
    "age_months": 12.5,
    "age_text": "1 year",
-   "facts_checked": 2,
-   "first_seen": "2026-12-21",
-   "new": false
-  },
-  {
-   "id": "hssv-533853",
-   "name": "Adonis",
-   "species": "Dog",
-   "breed": "",
-   "age": "",
-   "sex": "Male",
-   "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/842722235.jpg?fit=1024%2C1381&ssl=1",
-   "url": "https://www.hssv.org/animals/533853/adonis",
-   "distance": 36.5,
-   "org": {
-    "id": "hssv",
-    "name": "Humane Society Silicon Valley",
-    "type": "Shelter",
-    "city": "Milpitas",
-    "state": "CA",
-    "url": "https://www.hssv.org",
-    "lat": 37.4231,
-    "lon": -121.9095,
-    "region": "Northern California",
-    "metro": "Bay Area",
-    "subarea": "South Bay"
-   },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/397494388.jpg?fit=1024%2C1381&ssl=1",
-   "photo_checked": 3,
    "facts_checked": 2,
    "first_seen": "2026-12-21",
    "new": false
@@ -1012,38 +1014,6 @@
    },
    "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2129669604.jpg?fit=1024%2C1200&ssl=1",
    "photo_checked": 3,
-   "facts_checked": 2,
-   "first_seen": "2026-12-20",
-   "new": false
-  },
-  {
-   "id": "hssv-533535",
-   "name": "Domino",
-   "species": "Cat",
-   "breed": "",
-   "age": "Young",
-   "sex": "Male",
-   "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/266074870.jpg?fit=1024%2C1278&ssl=1",
-   "url": "https://www.hssv.org/animals/533535/domino",
-   "distance": 36.5,
-   "org": {
-    "id": "hssv",
-    "name": "Humane Society Silicon Valley",
-    "type": "Shelter",
-    "city": "Milpitas",
-    "state": "CA",
-    "url": "https://www.hssv.org",
-    "lat": 37.4231,
-    "lon": -121.9095,
-    "region": "Northern California",
-    "metro": "Bay Area",
-    "subarea": "South Bay"
-   },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1470966987.jpg?fit=1024%2C1365&ssl=1",
-   "photo_checked": 3,
-   "age_months": 24.2,
-   "age_text": "2 years",
    "facts_checked": 2,
    "first_seen": "2026-12-20",
    "new": false
@@ -1336,7 +1306,7 @@
    "age": "Baby",
    "sex": "Female",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2013737353.jpg?fit=1024%2C1338&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1924912682.jpg?fit=1024%2C1338&ssl=1",
    "url": "https://www.hssv.org/animals/531949/louise",
    "distance": 36.5,
    "org": {
@@ -1352,7 +1322,7 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/260726326.jpg?fit=1024%2C1338&ssl=1",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/2013737353.jpg?fit=1024%2C1338&ssl=1",
    "photo_checked": 3,
    "age_months": 2.1,
    "age_text": "2 months",
@@ -1368,7 +1338,7 @@
    "age": "Baby",
    "sex": "Female",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/656074946.jpg?fit=1024%2C1217&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1194413200.jpg?fit=1024%2C1217&ssl=1",
    "url": "https://www.hssv.org/animals/531946/lorine",
    "distance": 36.5,
    "org": {
@@ -1384,7 +1354,7 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/637304619.jpg?fit=1024%2C1217&ssl=1",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/656074946.jpg?fit=1024%2C1217&ssl=1",
    "photo_checked": 3,
    "age_months": 2.1,
    "age_text": "2 months",
@@ -1400,7 +1370,7 @@
    "age": "Baby",
    "sex": "Female",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/751204734.jpg?fit=1024%2C1218&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1094617961.jpg?fit=1024%2C1218&ssl=1",
    "url": "https://www.hssv.org/animals/531567/ripple",
    "distance": 36.5,
    "org": {
@@ -1416,7 +1386,7 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/265253902.jpg?fit=1024%2C1218&ssl=1",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/751204734.jpg?fit=1024%2C1218&ssl=1",
    "photo_checked": 3,
    "age_months": 1.8,
    "age_text": "8 weeks",
@@ -1432,7 +1402,7 @@
    "age": "Baby",
    "sex": "Female",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/639829412.jpg?fit=1024%2C1318&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/66210116.jpg?fit=1024%2C1318&ssl=1",
    "url": "https://www.hssv.org/animals/531568/ruffle",
    "distance": 36.5,
    "org": {
@@ -1448,7 +1418,7 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1732434263.jpg?fit=1024%2C1318&ssl=1",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/639829412.jpg?fit=1024%2C1318&ssl=1",
    "photo_checked": 3,
    "age_months": 1.8,
    "age_text": "8 weeks",
@@ -1590,7 +1560,7 @@
    "age": "Young",
    "sex": "Male",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/90799943.jpg?fit=1024%2C1329&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/780515562.jpg?fit=1024%2C1329&ssl=1",
    "url": "https://www.hssv.org/animals/530949/gatsby",
    "distance": 36.5,
    "org": {
@@ -1606,7 +1576,7 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1192745182.jpg?fit=1024%2C1329&ssl=1",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/90799943.jpg?fit=1024%2C1329&ssl=1",
    "photo_checked": 3,
    "age_months": 24.0,
    "age_text": "2 years",
@@ -1652,7 +1622,7 @@
    "age": "Baby",
    "sex": "Male",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1665466383.jpg?fit=1024%2C1239&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/896738037.jpg?fit=1024%2C1239&ssl=1",
    "url": "https://www.hssv.org/animals/530726/snapple",
    "distance": 36.5,
    "org": {
@@ -1668,7 +1638,7 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1070822048.jpg?fit=1024%2C1239&ssl=1",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1665466383.jpg?fit=1024%2C1239&ssl=1",
    "photo_checked": 3,
    "age_months": 2.1,
    "age_text": "2 months",
@@ -1806,7 +1776,7 @@
    "age": "Young",
    "sex": "Female",
    "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/510965620.jpg?fit=1024%2C1319&ssl=1",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1734896297.jpg?fit=1024%2C1319&ssl=1",
    "url": "https://www.hssv.org/animals/530083/anchovy",
    "distance": 36.5,
    "org": {
@@ -1822,7 +1792,7 @@
     "metro": "Bay Area",
     "subarea": "South Bay"
    },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1622800714.jpg?fit=1024%2C1365&ssl=1",
+   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/510965620.jpg?fit=1024%2C1319&ssl=1",
    "photo_checked": 3,
    "age_months": 24.0,
    "age_text": "2 years",
@@ -2016,36 +1986,6 @@
    "age_text": "6 years",
    "facts_checked": 2,
    "first_seen": "2026-11-20",
-   "new": false
-  },
-  {
-   "id": "hssv-514778",
-   "name": "Stevie",
-   "species": "Dog",
-   "breed": "",
-   "age": "",
-   "sex": "Female",
-   "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/308510666.jpg?fit=1024%2C1713&ssl=1",
-   "url": "https://www.hssv.org/animals/514778/stevie",
-   "distance": 36.5,
-   "org": {
-    "id": "hssv",
-    "name": "Humane Society Silicon Valley",
-    "type": "Shelter",
-    "city": "Milpitas",
-    "state": "CA",
-    "url": "https://www.hssv.org",
-    "lat": 37.4231,
-    "lon": -121.9095,
-    "region": "Northern California",
-    "metro": "Bay Area",
-    "subarea": "South Bay"
-   },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/63444538.jpg?fit=1024%2C1649&ssl=1",
-   "photo_checked": 3,
-   "facts_checked": 2,
-   "first_seen": "2026-11-19",
    "new": false
   },
   {
@@ -2536,6 +2476,66 @@
   }
  ],
  "recently_left": [
+  {
+   "name": "Louise Belcher",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1739020545.jpg?fit=1024%2C1102&ssl=1",
+   "url": "https://www.hssv.org/animals/534098/louise-belcher",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-534098",
+   "left_on": "2026-12-25"
+  },
+  {
+   "name": "Brussel Sprouts",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1585305773.jpg?fit=1024%2C1306&ssl=1",
+   "url": "https://www.hssv.org/animals/534003/brussel-sprouts",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-534003",
+   "left_on": "2026-12-25"
+  },
+  {
+   "name": "Adonis",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/842722235.jpg?fit=1024%2C1381&ssl=1",
+   "url": "https://www.hssv.org/animals/533853/adonis",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-533853",
+   "left_on": "2026-12-25"
+  },
+  {
+   "name": "Gumdrop",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1885781096.jpg?fit=1024%2C1365&ssl=1",
+   "url": "https://www.hssv.org/animals/533703/gumdrop",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-533703",
+   "left_on": "2026-12-25"
+  },
+  {
+   "name": "Domino",
+   "species": "Cat",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/266074870.jpg?fit=1024%2C1278&ssl=1",
+   "url": "https://www.hssv.org/animals/533535/domino",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-533535",
+   "left_on": "2026-12-25"
+  },
+  {
+   "name": "Stevie",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/308510666.jpg?fit=1024%2C1713&ssl=1",
+   "url": "https://www.hssv.org/animals/514778/stevie",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-514778",
+   "left_on": "2026-12-25"
+  },
   {
    "name": "Amelie",
    "species": "Cat",
@@ -4575,56 +4575,6 @@
    "org": "Pets In Need",
    "id": "pets-in-need-10095",
    "left_on": "2026-12-11"
-  },
-  {
-   "name": "Rigatoni",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/370398074.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/530855/rigatoni",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-530855",
-   "left_on": "2026-12-10"
-  },
-  {
-   "name": "Minty",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1814815375.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/530799/minty",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-530799",
-   "left_on": "2026-12-10"
-  },
-  {
-   "name": "Squeak",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/453590868.jpg?fit=1024%2C1539&ssl=1",
-   "url": "https://www.hssv.org/animals/530708/squeak",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-530708",
-   "left_on": "2026-12-10"
-  },
-  {
-   "name": "Frost",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1183688493.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/530699/frost",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-530699",
-   "left_on": "2026-12-10"
-  },
-  {
-   "name": "Mina",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/725954827.jpg?fit=1024%2C1370&ssl=1",
-   "url": "https://www.hssv.org/animals/530209/williamina",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-530209",
-   "left_on": "2026-12-10"
   }
  ]
 }
