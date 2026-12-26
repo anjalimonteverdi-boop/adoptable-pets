@@ -7,15 +7,109 @@
   "lat": 37.7726,
   "lon": -122.4099
  },
- "updated": "2026-12-25",
- "generated_at": "2026-12-25T19:21:03+00:00",
+ "updated": "2026-12-26",
+ "generated_at": "2026-12-26T18:03:46+00:00",
  "source": "shelter websites",
  "summary": {
-  "new_today": 4,
-  "left_since_last_run": 6,
+  "new_today": 3,
+  "left_since_last_run": 1,
   "first_run": false
  },
  "animals": [
+  {
+   "id": "pets-in-need-13714",
+   "name": "Sylvester",
+   "species": "Cat",
+   "breed": "",
+   "age": "Baby",
+   "sex": "Male",
+   "size": "",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/sylvester3.jpg",
+   "url": "https://www.petsinneed.org/pet/sylvester/",
+   "distance": 29.4,
+   "org": {
+    "id": "pets-in-need",
+    "name": "Pets In Need",
+    "type": "Shelter",
+    "city": "Palo Alto",
+    "state": "CA",
+    "url": "https://www.petsinneed.org",
+    "lat": 37.424,
+    "lon": -122.101,
+    "region": "Northern California",
+    "metro": "Bay Area",
+    "subarea": "Peninsula"
+   },
+   "photo_source": "https://www.petsinneed.org/wp-content/uploads/2026/12/sylvester3.jpg",
+   "photo_checked": 3,
+   "age_months": 6.0,
+   "age_text": "6 months",
+   "facts_checked": 2,
+   "first_seen": "2026-12-26",
+   "new": true
+  },
+  {
+   "id": "hssv-534630",
+   "name": "Santana",
+   "species": "Cat",
+   "breed": "",
+   "age": "Baby",
+   "sex": "Female",
+   "size": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1222066081.jpg?fit=768%2C1024&ssl=1",
+   "url": "https://www.hssv.org/animals/534630/santana",
+   "distance": 36.5,
+   "org": {
+    "id": "hssv",
+    "name": "Humane Society Silicon Valley",
+    "type": "Shelter",
+    "city": "Milpitas",
+    "state": "CA",
+    "url": "https://www.hssv.org",
+    "lat": 37.4231,
+    "lon": -121.9095,
+    "region": "Northern California",
+    "metro": "Bay Area",
+    "subarea": "South Bay"
+   },
+   "photo_source": "https://www.hssv.org/wp-content/uploads/2026/12/1222066081.jpg",
+   "photo_checked": 3,
+   "age_months": 2.8,
+   "age_text": "3 months",
+   "facts_checked": 2,
+   "first_seen": "2026-12-26",
+   "new": true
+  },
+  {
+   "id": "pets-in-need-13765",
+   "name": "Gobo",
+   "species": "Cat",
+   "breed": "",
+   "age": "Baby",
+   "sex": "Male",
+   "size": "",
+   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/gobo.jpg",
+   "url": "https://www.petsinneed.org/pet/gobo/",
+   "distance": 29.4,
+   "org": {
+    "id": "pets-in-need",
+    "name": "Pets In Need",
+    "type": "Shelter",
+    "city": "Palo Alto",
+    "state": "CA",
+    "url": "https://www.petsinneed.org",
+    "lat": 37.424,
+    "lon": -122.101,
+    "region": "Northern California",
+    "metro": "Bay Area",
+    "subarea": "Peninsula"
+   },
+   "photo_source": "https://www.petsinneed.org/wp-content/uploads/2026/12/gobo.jpg",
+   "photo_checked": 3,
+   "facts_checked": 2,
+   "first_seen": "2026-12-26",
+   "new": true
+  },
   {
    "id": "hssv-534609",
    "name": "Stevie",
@@ -44,7 +138,7 @@
    "photo_checked": 3,
    "facts_checked": 2,
    "first_seen": "2026-12-25",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534495",
@@ -76,7 +170,7 @@
    "age_text": "7 weeks",
    "facts_checked": 2,
    "first_seen": "2026-12-25",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534493",
@@ -108,7 +202,7 @@
    "age_text": "7 weeks",
    "facts_checked": 2,
    "first_seen": "2026-12-25",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534584",
@@ -138,7 +232,7 @@
    "photo_checked": 3,
    "facts_checked": 2,
    "first_seen": "2026-12-25",
-   "new": true
+   "new": false
   },
   {
    "id": "hssv-534451",
@@ -855,38 +949,6 @@
    "photo_source": "https://www.petsinneed.org/wp-content/uploads/2026/12/IMG_8012-scaled.jpeg",
    "photo_checked": 3,
    "age_months": 12.0,
-   "age_text": "1 year",
-   "facts_checked": 2,
-   "first_seen": "2026-12-21",
-   "new": false
-  },
-  {
-   "id": "hssv-533690",
-   "name": "Claire",
-   "species": "Dog",
-   "breed": "",
-   "age": "Young",
-   "sex": "Female",
-   "size": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1191657300.jpg?fit=1024%2C1367&ssl=1",
-   "url": "https://www.hssv.org/animals/533690/claire",
-   "distance": 36.5,
-   "org": {
-    "id": "hssv",
-    "name": "Humane Society Silicon Valley",
-    "type": "Shelter",
-    "city": "Milpitas",
-    "state": "CA",
-    "url": "https://www.hssv.org",
-    "lat": 37.4231,
-    "lon": -121.9095,
-    "region": "Northern California",
-    "metro": "Bay Area",
-    "subarea": "South Bay"
-   },
-   "photo_source": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/393151424.jpg?fit=1024%2C1367&ssl=1",
-   "photo_checked": 3,
-   "age_months": 12.5,
    "age_text": "1 year",
    "facts_checked": 2,
    "first_seen": "2026-12-21",
@@ -2476,6 +2538,16 @@
   }
  ],
  "recently_left": [
+  {
+   "name": "Claire",
+   "species": "Dog",
+   "breed": "",
+   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1191657300.jpg?fit=1024%2C1367&ssl=1",
+   "url": "https://www.hssv.org/animals/533690/claire",
+   "org": "Humane Society Silicon Valley",
+   "id": "hssv-533690",
+   "left_on": "2026-12-26"
+  },
   {
    "name": "Louise Belcher",
    "species": "Cat",
@@ -4455,126 +4527,6 @@
    "org": "Pets In Need",
    "id": "pets-in-need-12415",
    "left_on": "2026-12-12"
-  },
-  {
-   "name": "Slash, Axl",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://berkeleyhumane.org/wp-content/uploads/2026/12/IMG_1926-Large.jpg",
-   "url": "https://berkeleyhumane.org/adoptable_pets/slash-axl/",
-   "org": "Berkeley Humane",
-   "id": "berkeley-humane-84714",
-   "left_on": "2026-12-11"
-  },
-  {
-   "name": "Zucchini",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/457667726.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/531223/zucchini",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-531223",
-   "left_on": "2026-12-11"
-  },
-  {
-   "name": "Todd",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/159589950.jpg?fit=768%2C1024&ssl=1",
-   "url": "https://www.hssv.org/animals/531018/todd",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-531018",
-   "left_on": "2026-12-11"
-  },
-  {
-   "name": "Courgette",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/495098984.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/530839/courgette",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-530839",
-   "left_on": "2026-12-11"
-  },
-  {
-   "name": "Brisk",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/1748243541.jpg?fit=1024%2C1222&ssl=1",
-   "url": "https://www.hssv.org/animals/530722/brisk",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-530722",
-   "left_on": "2026-12-11"
-  },
-  {
-   "name": "Jingle Bells",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/311062368.jpg?fit=1024%2C1365&ssl=1",
-   "url": "https://www.hssv.org/animals/527586/casper",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-527586",
-   "left_on": "2026-12-11"
-  },
-  {
-   "name": "Jeffrey",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://i0.wp.com/www.hssv.org/wp-content/uploads/2026/12/613207868.jpg?fit=1024%2C1280&ssl=1",
-   "url": "https://www.hssv.org/animals/516857/jeffrey",
-   "org": "Humane Society Silicon Valley",
-   "id": "hssv-516857",
-   "left_on": "2026-12-11"
-  },
-  {
-   "name": "Confetti",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/A186657.001.jpg",
-   "url": "https://www.petsinneed.org/pet/confetti/",
-   "org": "Pets In Need",
-   "id": "pets-in-need-12894",
-   "left_on": "2026-12-11"
-  },
-  {
-   "name": "Marianne",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/12/Screenshot-2026-12-07-135714.png",
-   "url": "https://www.petsinneed.org/pet/marianne-needs-birthday-weight/",
-   "org": "Pets In Need",
-   "id": "pets-in-need-12731",
-   "left_on": "2026-12-11"
-  },
-  {
-   "name": "Curly",
-   "species": "Dog",
-   "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/11/IMG_0247-scaled.jpeg",
-   "url": "https://www.petsinneed.org/pet/curly/",
-   "org": "Pets In Need",
-   "id": "pets-in-need-12249",
-   "left_on": "2026-12-11"
-  },
-  {
-   "name": "Kimchi",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/11/IMG_0424-e1794858101145.jpg",
-   "url": "https://www.petsinneed.org/pet/pa-kittens-template/",
-   "org": "Pets In Need",
-   "id": "pets-in-need-12026",
-   "left_on": "2026-12-11"
-  },
-  {
-   "name": "Sabrina",
-   "species": "Cat",
-   "breed": "",
-   "photo": "https://www.petsinneed.org/wp-content/uploads/2026/10/Sabrina3.jpg",
-   "url": "https://www.petsinneed.org/pet/sabrina-2/",
-   "org": "Pets In Need",
-   "id": "pets-in-need-10095",
-   "left_on": "2026-12-11"
   }
  ]
 }
